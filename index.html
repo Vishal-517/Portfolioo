@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishal Arsha | Java Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/e4606d55aa.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" class="logo" alt="Logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Learning Journey</a></li>
+                    <li><a href="#portfolio">My Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-regular fa-circle-xmark close-icon" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars menu-icon" onclick="openmenu()"></i>
+            </nav>
+
+            <div class="header-text">
+               
+                <h1>Hello, I'm<br>      <span>Vishal</span> Arsha</h1>
+                 <p class="header-tag"> Aspiring for(Full Stack Java Developer)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+     <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/me3.png" alt="Vishal Arsha">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="subtitle">About Me</h1>
+                    <p class="about-desc">
+                        I'm <strong>Vishal Arsha</strong>, a recent B.Tech Computer Science graduate from
+                        <strong>Vignana Bharathi Institute of Technology</strong>, Hyderabad, with a CGPA of 7.01.
+                        I am aspiring to build my career as a Java Full Stack Developer. I have built a strong
+                        foundation in frontend technologies including HTML, CSS, JavaScript, and React, as well as
+                        backend development using Java and Spring Boot. Through my internship at Plasmid Innovations,
+                        I gained practical experience in developing real-world websites. I am now actively seeking
+                        a full-time opportunity where I can apply my skills, keep learning, and grow as a developer.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+
+                    <!-- SKILLS -->
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li>
+                                <span>Languages</span>
+                                 Java, Python(basics)
+                            </li>
+                            <li>
+                                <span>Frontend</span>
+                                HTML, CSS, JavaScript, React.js
+                            </li>
+                            <li>
+                                <span>Backend</span>
+                                Java, Spring Boot, REST APIs ,MySql
+                            </li>
+                            <li>
+                             <span>Core Concepts</span>
+                             Object-Oriented Programming (OOP),
+                                    Data Structures & Algorithms (DSA),
+                                           JDBC,
+                                            Collections Framework
+                          </li>
+                        </ul>
+                    </div>
+
+                    <!-- EXPERIENCE -->
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li>
+                                <span>Web Development Intern — Plasmid Innovations</span>
+                                Developed and maintained responsive websites; worked on real-world client projects using HTML, CSS, JavaScript and Java backend technologies.
+                            </li>
+                            <li>
+                                <span>Certification — Internshala</span>
+                                Completed <em>Web Full Stack Development</em> course covering frontend and backend fundamentals with hands-on projects.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- EDUCATION -->
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li>
+                                <span>B.Tech — Computer Science &amp; Engineering</span>
+                                Vignana Bharathi Institute of Technology, Hyderabad &nbsp;|&nbsp; CGPA: 7.01
+                            </li>
+                            <li>
+                                <span>Intermediate — MPC</span>
+                                Telangana State Board
+                            </li>
+                            <li>
+                                <span>Certifications</span>
+                                Web Full Stack Development (Internshala)
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <div id="services">
+        <div class="container">
+            <h1 class="subtitle">Learning Journey</h1>
+            <div class="services-list">
+
+                <!-- Each card: icon + title always visible. p + a hidden, revealed on hover over bg image -->
+                <div class="service-card" style="--bg: url('images/leetcode.png')">
+                    <div class="card-default">
+                        <i class="fa-solid fa-code"></i>
+                        <h2>LeetCode Journey</h2>
+                    </div>
+                    <div class="card-hover">
+                        <i class="fa-solid fa-code"></i>
+                        <h2>LeetCode Journey</h2>
+                        <p>Solved and tracked Data Structures and Algorithms problems on LeetCode to strengthen problem-solving, logical thinking, and coding skills for technical interviews.</p>
+                        <a href="https://leetcode.com/u/Vishal_Arsha/">Learn more</a>
+                    </div>
+                </div>
+
+                <div class="service-card" style="--bg: url('images/internshala.png')">
+                    <div class="card-default">
+                        <i class="fa-solid fa-crop"></i>
+                        <h2>Web Development Course</h2>
+                    </div>
+                    <div class="card-hover">
+                        <i class="fa-solid fa-crop"></i>
+                        <h2>Web Development Course</h2>
+                        <p>Completed training in front-end and full-stack web development, building responsive web applications using modern technologies and best practices.</p>
+                        <a href="https://trainings.internshala.com/s/v/3605080/5366d5a4">Learn more</a>
+                    </div>
+                </div>
+
+                <div class="service-card" style="--bg: url('images/zscaler.jpeg')">
+                    <div class="card-default">
+                        <i class="fa-brands fa-app-store"></i>
+                        <h2>Zscaler Zero Trust Associate</h2>
+                    </div>
+                    <div class="card-hover">
+                        <i class="fa-brands fa-app-store"></i>
+                        <h2>Zscaler Zero Trust Associate</h2>
+                        <p>Certified in Zscaler Zero Trust fundamentals, including secure access, Zero Trust architecture, and cloud security best practices.</p>
+                        <a href="https://verify.skilljar.com/c/yid9zxz66byf">Learn more</a>
+                    </div>
+                </div>
+
+                <div class="service-card" style="--bg: url('images/internship.jpeg')">
+                    <div class="card-default">
+                        <i class="fa-solid fa-database"></i>
+                        <h2>Web Development Intern</h2>
+                    </div>
+                    <div class="card-hover">
+                        <i class="fa-solid fa-database"></i>
+                        <h2>Web Development Intern</h2>
+                        <p>Completed a Web Development Internship at Plasmid, working on web application development and gaining practical industry experience.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="subtitle">My Work </h1> 
+
+            <div class="work-list" id="work-list-main">
+                <div class="work">
+                    <img src="images/g1.png" alt="Social Media App">
+                    <div class="layer">
+                        <h3>Prime Chat</h3>
+                        <p>A real-time collaboration platform built with the MERN stack, featuring instant messaging with WebSockets, encrypted developer workspaces, secure authentication, and an integrated AI assistant for enhanced productivity..</p>
+                        <a href="https://primechat-app-frontend.onrender.com/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/g2.png" alt="Music Listen App">
+                    <div class="layer">
+                        <h3>MediAI</h3>
+                        <p>Built a healthcare web application using Spring Boot and JWT Authentication. Integrated an AI agent that analyzes user symptoms and suggests suitable medicines. Developed a secure admin dashboard with CRUD operations for managing medicines, categories, and inventory.</p>
+                        <a href="https://vishal-mocha.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/g3.png" alt="Online Shopping App">
+                    <div class="layer">
+                        <h3>MealSync</h3>
+                        <p>Developed a responsive full-stack food ordering web application using React.js, Spring Boot, and MySQL. Implemented user-friendly interfaces for browsing food items, placing orders, and managing accounts. Built RESTful APIs and CRUD functionalities for food management, order processing, and database operations. Designed a modern, mobile-friendly UI to provide a seamless ordering experience across devices.</p>
+                        <a href="https://meal-sync-online-food-ordering-ecos.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-list" id="work-list-extra">
+                <div class="work">
+                    <img src="images/g6.png" alt="Portfolio Website">
+                    <div class="layer">
+                        <h3>Machine Learning</h3>
+                        <p>Explored machine learning concepts using python libraries through a hands-on project involving data processing, model training, and prediction to solve real-world problems..</p>
+                        <a href="https://github.com/vishal51701/PREDICTIVE-MODELING-Ediglobe-minor-project-.git"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/g5.png" alt="Food Delivery App">
+                    <div class="layer">
+                        <h3>Animated Landing Page</h3>
+                        <p>Built a responsive and visually appealing landing page with smooth animations, video backgrounds, and interactive user interface components.</p>
+                        <a href="https://github.com/vishal51701/animatedweb.git"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/g4.png" alt="Finance Dashboard">
+                    <div class="layer">
+                        <h3>Currency Converter</h3>
+                        <p>Developed a currency converter application that enables users to convert between one to another country multiple country currencies using real-time exchange rates. Built an intuitive user interface focused on accuracy, usability, and seamless user experience.</p>
+                        <a href="https://currencyconvertor-d92e.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="btn" id="see-more-btn" onclick="toggleProjects(event)">See More</a>
+        </div>
+    </div>
+
+    <!-- ============ CONTACT ============ -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="subtitle">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>arshavishal771@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+91 7396556812</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/arsha-vishal-57326a2a5/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/VishalResume.pdf" download class="btn btn2">Download Resume</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Send Message</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; Arsha &mdash; Made with ❤️ by <strong>Vishal Arsha</strong></p>
+        </div>
+    </div>
+
+    <!-- ============ SCRIPTS ============ -->
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (var tablink of tablinks) tablink.classList.remove("active-link");
+            for (var tabcontent of tabcontents) tabcontent.classList.remove("active-tab");
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu() { sidemenu.style.right = "0"; }
+        function closemenu() { sidemenu.style.right = "-260px"; }
+    </script>
+    <script>
+        var isExpanded = false;
+        function toggleProjects(e) {
+            e.preventDefault();
+            var extra = document.getElementById("work-list-extra");
+            var btn = document.getElementById("see-more-btn");
+            if (!isExpanded) {
+                extra.classList.add("visible");
+                btn.textContent = "See Less";
+                isExpanded = true;
+            } else {
+                extra.classList.remove("visible");
+                btn.textContent = "See More";
+                isExpanded = false;
+            }
+        }
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbynbl3e51u9Gr_dvj6iIakTyULv-sQZsKbR3wzIP2YmEzATB_anwGCd5cmGVFU-tkoR/exec';
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById("msg");
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(() => {
+                    msg.innerHTML = "Message sent successfully!";
+                    setTimeout(() => { msg.innerHTML = ""; }, 3000);
+                    form.reset();
+                })
+                .catch(error => console.error('Error!', error.message));
+        });
+    </script>
+
+</body>
+</html>
